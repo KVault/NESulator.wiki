@@ -9,6 +9,6 @@ Some references to read and to figure out what we're going to use:
 * A 'recent' post on Medium, [interesting read](https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe) but not very technical
 * [6502 Emulation notes](http://slack.net/%7Eant/nes-emu/6502.html)
 * A good [HOW TO](http://fms.komkon.org/EMUL8/HOWTO.html) on how to write emulation programs. Not specific to NES but it does touch topics about C performance and architecture. Might be a good read
-* Yet another [Documentation] (http://web.textfiles.com/games/nestech.txt) on how to write a NES emulator. 
+* Yet another [Documentation](http://web.textfiles.com/games/nestech.txt) on how to write a NES emulator. 
 * [Post](http://yizhang82.me/nes-emu-overview) about best practices and how to tackle the tasks
 
