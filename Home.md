@@ -1,4 +1,4 @@
- It's dangerous to go alone take this 
+ It's dangerous to go alone take [this](https://github.com/KVault/NESulator/wiki/Reference) 
 
                   .               ,.
                   T."-._..---.._,-"/|
