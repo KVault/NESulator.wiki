@@ -2,7 +2,7 @@ Some references to read and to figure out what we're going to use:
 
 ### Libs
 * For the GUI: [GTK+](https://www.gtk.org) cross platform GUI toolkit
-* What about [Nuklear](https://github.com/vurtun/nuklear) thing for the UI? We could write it in Lua!
+* What about [Nuklear](https://github.com/vurtun/nuklear) thing for the UI? We could write it in Lua! A lot of people use Lua to script out debugging operations on emulators. Might be a good idea at some point
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
