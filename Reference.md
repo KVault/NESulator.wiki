@@ -1,15 +1,17 @@
 Some references to read and to figure out what we're going to use:
 
 ### Libs
-* For the GUI: [GTK+](https://www.gtk.org) cross platform GUI toolkit
+* For the GUI: [GTK+](https://www.gtk.org) cross-platform GUI toolkit
 * What about [Nuklear](https://github.com/vurtun/nuklear) thing for the UI? We could write it in Lua! A lot of people use Lua to script out debugging operations on emulators. Might be a good idea at some point
+* [Minimalist C Libraries](http://nullprogram.com/blog/2018/06/10). Examples of low footprint libraries.
+* [Suckless](https://suckless.org). Old school libraries and tools, with good practices in mind. Good for references.
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
-* More from Nesdev [this](http://nesdev.com/NES%20emulator%20development%20guide.txt) is a txt guide on how to write an emulator. 
+* More from Nesdev [this](http://nesdev.com/NES%20emulator%20development%20guide.txt) is a plain text guide on how to write an emulator. 
 * A 'recent' post on Medium, [interesting read](https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe) but not very technical
 * [6502 Emulation notes](http://slack.net/%7Eant/nes-emu/6502.html)
 * A good [HOW TO](http://fms.komkon.org/EMUL8/HOWTO.html) on how to write emulation programs. Not specific to NES but it does touch topics about C performance and architecture. Might be a good read
-* Yet another [Documentation](http://web.textfiles.com/games/nestech.txt) on how to write a NES emulator. 
+* Yet another [Documentation](http://web.textfiles.com/games/nestech.txt) on how to write an NES emulator. 
 * [Post](http://yizhang82.me/nes-emu-overview) about best practices and how to tackle the tasks
 
