@@ -5,6 +5,7 @@ Some references to read and to figure out what we're going to use:
 * What about [Nuklear](https://github.com/vurtun/nuklear) thing for the UI? We could write it in Lua! A lot of people use Lua to script out debugging operations on emulators. Might be a good idea at some point
 * [Minimalist C Libraries](http://nullprogram.com/blog/2018/06/10). Examples of low footprint libraries.
 * [Suckless](https://suckless.org). Old school libraries and tools, with good practices in mind. Good for references.
+* [Single-file public-domain/open source libraries with minimal dependencies](https://github.com/nothings/single_file_libs) More minimalist or single file libs with a low footprint. Some of them are for 2D graphics.
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
