@@ -1,7 +1,8 @@
 Some references to read and to figure out what we're going to use:
 
 ### Talks
-* [This crazy ass dude ](https://www.youtube.com/watch?v=fWqBmmPQP40)
+* [This crazy ass dude ](https://www.youtube.com/watch?v=fWqBmmPQP40). Must watch
+* [Simulating a 6502 in JS](https://www.youtube.com/watch?v=7WuRq-Wmw5o)
 
 ### Libs
 * For the GUI: [GTK+](https://www.gtk.org) cross-platform GUI toolkit
@@ -18,4 +19,6 @@ Some references to read and to figure out what we're going to use:
 * A good [HOW TO](http://fms.komkon.org/EMUL8/HOWTO.html) on how to write emulation programs. Not specific to NES but it does touch topics about C performance and architecture. Might be a good read
 * Yet another [Documentation](http://web.textfiles.com/games/nestech.txt) on how to write an NES emulator. 
 * [Post](http://yizhang82.me/nes-emu-overview) about best practices and how to tackle the tasks
+* [Visual6502](http://www.visual6502.org/) Javascript physical simulation of a 6502. 
+* [Same as above] (https://github.com/mist64/perfect6502) but a crazy man wrote it in C
 
