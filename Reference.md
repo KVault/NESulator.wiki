@@ -1,5 +1,8 @@
 Some references to read and to figure out what we're going to use:
 
+### Talks
+* [This crazy ass dude ](https://www.youtube.com/watch?v=fWqBmmPQP40)
+
 ### Libs
 * For the GUI: [GTK+](https://www.gtk.org) cross-platform GUI toolkit
 * What about [Nuklear](https://github.com/vurtun/nuklear) thing for the UI? We could write it in Lua! A lot of people use Lua to script out debugging operations on emulators. Might be a good idea at some point
