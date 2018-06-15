@@ -20,5 +20,5 @@ Some references to read and to figure out what we're going to use:
 * Yet another [Documentation](http://web.textfiles.com/games/nestech.txt) on how to write an NES emulator. 
 * [Post](http://yizhang82.me/nes-emu-overview) about best practices and how to tackle the tasks
 * [Visual6502](http://www.visual6502.org/) Javascript physical simulation of a 6502. 
-* [Same as above](https://github.com/mist64/perfect6502) but a crazy man wrote it in C
+* [Same as above](https://github.com/mist64/perfect6502) but a crazy dude wrote it in C
 
