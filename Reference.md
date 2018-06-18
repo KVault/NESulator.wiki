@@ -14,6 +14,7 @@ Some references to read and to figure out what we're going to use:
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
+* Found this txt [Emulator development guide](http://nesdev.com/NES%20emulator%20development%20guide.txt) it has a lot of how-to's and good practices. Probably not something to begin with, but we'll use it to fine tune the emulator
 * More from Nesdev [this](http://nesdev.com/NES%20emulator%20development%20guide.txt) is a plain text guide on how to write an emulator. 
 * A 'recent' post on Medium, [interesting read](https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe) but not very technical
 * [6502 Emulation notes](http://slack.net/%7Eant/nes-emu/6502.html)
