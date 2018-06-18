@@ -11,6 +11,7 @@ Some references to read and to figure out what we're going to use:
 * [Suckless](https://suckless.org). Old school libraries and tools, with good practices in mind. Good for references.
 * [Single-file public-domain/open source libraries with minimal dependencies](https://github.com/nothings/single_file_libs) More minimalist or single file libs with a low footprint. Some of them are for 2D graphics.
 * For logging and debug: [Log4C](http://log4c.sourceforge.net/)? Or should we write our own super-simple logging (To file and console) library? 
+* Good old [SDL](https://www.libsdl.org/). Even if it's in C++ we can split UI/Input/Audio in this layer and make the emulator go wild in C? 
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
