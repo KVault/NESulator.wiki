@@ -12,7 +12,7 @@ Some references to read and to figure out what we're going to use:
 * [Single-file public-domain/open source libraries with minimal dependencies](https://github.com/nothings/single_file_libs) More minimalist or single file libs with a low footprint. Some of them are for 2D graphics.
 * For logging and debug: [Log4C](http://log4c.sourceforge.net/)? Or should we write our own super-simple logging (To file and console) library? 
 * Good old [SDL](https://www.libsdl.org/). Even if it's in C++ we can split UI/Input/Audio in this layer and make the emulator go wild in C? 
-* For unit testing. [CTest](https://cmake.org/cmake/help/latest/manual/ctest.1.html#synopsis) Really nice idea, given the fact that we're using CMake already. Just select a different configuration and run those tests!
+* For unit testing. [CTest](https://cmake.org/cmake/help/latest/manual/ctest.1.html#synopsis) Really nice idea, given the fact that we're using CMake already. Just select a different configuration and run those tests! [Here's](https://gitlab.kitware.com/cmake/community/wikis/doc/ctest/Testing-With-CTest) another tutorial, I found it easier to understand.
 
 ### Documentation and read
 * [Nesdev](http://wiki.nesdev.com/w/index.php/Nesdev) has **a lot** of information available. A good place to start is the [CPU page](http://wiki.nesdev.com/w/index.php/CPU)
