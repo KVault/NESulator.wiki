@@ -8,3 +8,6 @@ ones.**
 
 ### [Memory Map](http://wiki.nesdev.com/w/index.php/CPU_memory_map) 
 And a special mention to [Memory mirroring](http://wiki.nesdev.com/w/index.php/Mirroring#Memory_Mirroring)
+
+### [Union in C](http://devdocs.io/c/language/union)
+We should consider using Unions to access a byte/nibble/word or different registers with a single access. [This guy](https://stackoverflow.com/questions/20005349/define-union-that-can-access-bits-nibbles-bytes) asked the same question in our lord and savior [StackOverflow](https://lh4.googleusercontent.com/-ZPeKhSfN0ZY/AAAAAAAAAAI/AAAAAAAAAE0/dRK4mggsNcc/photo.jpg?sz=328)
