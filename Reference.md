@@ -27,4 +27,5 @@ Some references to read and to figure out what we're going to use:
 * [Visual6502](http://www.visual6502.org/) Javascript physical simulation of a 6502. 
 * [Same as above](https://github.com/mist64/perfect6502) but a crazy dude wrote it in C
 * [6502 Opcodes](http://www.6502.org/tutorials/6502opcodes.html)
+* [Games and its mappers](http://tuxnes.sourceforge.net/nesmapper.txt)
 
