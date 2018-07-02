@@ -29,5 +29,6 @@ Some references to read and to figure out what we're going to use:
 * [6502 Opcodes](http://www.6502.org/tutorials/6502opcodes.html)
 * [Games and its mappers](http://tuxnes.sourceforge.net/nesmapper.txt)
 * [Addressing modes](http://www.obelisk.me.uk/6502/addressing.html#IDX)
+* [Moar about the addressing](http://www.emulator101.com/6502-addressing-modes.html)
 * [Another 6502 reference](http://www.obelisk.me.uk/6502/reference.html)
 
