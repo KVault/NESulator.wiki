@@ -28,4 +28,6 @@ Some references to read and to figure out what we're going to use:
 * [Same as above](https://github.com/mist64/perfect6502) but a crazy dude wrote it in C
 * [6502 Opcodes](http://www.6502.org/tutorials/6502opcodes.html)
 * [Games and its mappers](http://tuxnes.sourceforge.net/nesmapper.txt)
+* [Addressing modes](http://www.obelisk.me.uk/6502/addressing.html#IDX)
+* [Another 6502 reference](http://www.obelisk.me.uk/6502/reference.html)
 
