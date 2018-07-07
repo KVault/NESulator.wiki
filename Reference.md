@@ -31,4 +31,5 @@ Some references to read and to figure out what we're going to use:
 * [Addressing modes](http://www.obelisk.me.uk/6502/addressing.html#IDX)
 * [Moar about the addressing](http://www.emulator101.com/6502-addressing-modes.html)
 * [Another 6502 reference](http://www.obelisk.me.uk/6502/reference.html)
+* [Opcodes in 'C mode'](http://www.oxyron.de/html/opcodes02.html)
 
