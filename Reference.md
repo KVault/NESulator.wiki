@@ -33,4 +33,6 @@ Some references to read and to figure out what we're going to use:
 * [Another 6502 reference](http://www.obelisk.me.uk/6502/reference.html)
 * [Opcodes in 'C mode'](http://www.oxyron.de/html/opcodes02.html)
 * [NESTest](http://www.qmtpro.com/~nes/misc/nestest.txt)
+* [Invalid OPcodes](http://www.ffd2.com/fridge/docs/6502-NMOS.extra.opcodes)
+
 
