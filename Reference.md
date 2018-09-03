@@ -34,5 +34,6 @@ Some references to read and to figure out what we're going to use:
 * [Opcodes in 'C mode'](http://www.oxyron.de/html/opcodes02.html)
 * [NESTest](http://www.qmtpro.com/~nes/misc/nestest.txt)
 * [Invalid OPcodes](http://www.ffd2.com/fridge/docs/6502-NMOS.extra.opcodes)
+* [Writing a NES game](http://blog.tozt.net/2014/10/19/writing-an-nes-game-part-4/)
 
 
